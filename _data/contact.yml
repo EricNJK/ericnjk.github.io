@@ -21,7 +21,7 @@
 #
 - type: linkedin
   icon: 'fab fa-linkedin'   # icons powered by <https://fontawesome.com/>
-  url:  'https://www.linkedin.com/in/eric-njoroge-67861a188' # Fill with your Linkedin homepage
+  url:  'https://www.linkedin.com/in/eric-njoroge-kamau' # Fill with your Linkedin homepage
 #
 - type: stack-overflow
   icon: 'fab fa-stack-overflow'
